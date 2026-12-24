@@ -1,0 +1,29 @@
+MATCH RULE (fixed before any result)
+Main pair, from our own estimates: employment-to-population ratio -0.2 percentage points; wages -0.42 percent.
+1. Same sign, and each effect within 4 percent of print: employment in [-0.208, -0.192], wages in [-0.4368, -0.4032].
+2. The band is tested against the wrong versions below. If one of them, or "no effect", passes it for BOTH effects,
+   our result must also round to the printed digits (-0.2 and -0.42).
+3. The tighter printed figures must hold too: workers per robot rounds to 3.3; jobs round to 400,000 (one digit).
+4. A failure of 1, of 2 when it applies, or of 3 is a miss, and is reported as a miss. Nothing is changed after.
+On the way (reported, a miss stops the reading of the pair): Table 7 panel A column 3 -0.388 and column 6 -0.768 within 4 percent, N 722 and 87,100.
+
+WRONG VERSIONS, named before any result (each run through the whole chain)
+W1  labor share in tasks of 1 (the simplified propositions)
+W2  the local effects taken as the aggregate ones
+W3  neighbouring columns 1 and 4 of panel A
+W4  neighbouring columns 2 and 5 of panel A
+W5  panel C (1990-2014) columns 3 and 6
+W6  panel D (2000-2007) columns 3 and 6
+W7  ordinary least squares in place of instrumental variables
+W8  no weights in the regressions
+W9  percentage points fed as percent (no base) on the way in, base on the way out
+W10 unweighted average of the base ratio (30.44)
+W11 gammaM/gammaL left out (set to 1)
+W12 lambda = 1 (no substitution between zones beyond sigma)
+W13 psi = 0
+W14 pi0 = 0.5
+W15 no effect (0, 0)
+
+SIDE CHECKS (reported, not deciding)
+eta 0.79 and epsilon 0.17; eta/(1+eta) 0.44; tradable productivity +0.33 percent; capital income +1.87 percent; robot use +136 percent;
+panel C: eta 1, epsilon 0.39, employment -0.15 points, wages -0.67 percent; all 48 cells of Table A34; all 30 estimates of Table 7.

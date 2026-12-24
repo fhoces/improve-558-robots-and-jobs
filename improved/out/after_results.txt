@@ -1,0 +1,12 @@
+What was done after the first result was seen (nothing in out/choices.tsv or out/match_rule.txt was changed; their sha256 stand in out/frozen_at.txt)
+1. code/01_table7.R: the first-stage F statistic uses (N-1)/(N-K) in place of N/(N-K). Diagnostic only. The first run gave 33.57 against the printed 33.62 for column 3.
+2. code/model.R: one more output, the change in non-labor income from equation (A40), for the side check "capital income +1.87 percent". The rule had
+   named no variable for it; the price of capital (first run) gives -0.05 and is not that number. The main pair did not change (out/aggregate_first_run.csv).
+3. code/03_after_the_fact.R was written: a search for the origin of the gap. It does not count for the match.
+4. test/closed_forms.R was written: a check of the two linear systems.
+Second check, 23 December 2026 (another agent; no result of the main pair changed, no frozen choice changed)
+5. test/closed_forms.R: it compared three of the four closed forms only without an income effect, and its note said that their printed brackets do not
+   close, which is not so for the employment form of Proposition A6. It now compares all four with an income effect too, for 12 parameter sets.
+6. code/03_after_the_fact.R: part C also shows 39 percent both ways and counts jobs with the 180,000 robots of 1990 to 2014 (before: 120,000);
+   part D is new, one ratio in both directions from 30 to 60 percent.
+7. Choice 6 says that the paper names no base. Table A9 of the online appendix prints the ratio of 1990 as 0.35. It does not link it to the conversion.

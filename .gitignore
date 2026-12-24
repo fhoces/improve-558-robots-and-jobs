@@ -1,0 +1,9 @@
+__pycache__/
+.DS_Store
+.Rhistory
+*.pdf
+*.zip
+*.dta
+*.do
+improved/inputs/*
+!improved/inputs/SOURCES.txt

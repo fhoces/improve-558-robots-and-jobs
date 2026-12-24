@@ -1,0 +1,6 @@
+# Five files of the folder clean_data of the authors' replication package (address in section 7 of the report), SHA-256
+d1eae149237d7ac664fee5ad5550b973aa719d3b953b37d260b40619d335dbc4  covariates_1990.dta
+2d3c0f23184ed06481819bc5e168cf4c8f6c5dc6a27ea461cda091b6eb937bee  covariates_2000.dta
+cc0adf872619791922df6c34d89e5519217ba5a72eaf3360fa5a76abd7b751b8  czones_exposure_longdif.dta
+66e4dc3ddb8774e16a78d723252bf0451d0050f2c18daf2af7580ad472521699  outcomes_longdif_czone.dta
+f4c66fb7f889b49ffa7c51c591acc614eccf73d1bc87175dc2f18053fa1d27d4  outcomes_longdif_group.dta

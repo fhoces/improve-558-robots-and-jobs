@@ -1,0 +1,13 @@
+Wed Dec 23 17:31:52 PST 2026
+Seen before this moment, with nothing computed by code except the averages of the base ratio:
+- All printed targets (article, online appendix, Table A34) and the formulas.
+- The averages of base_emppriv (35.26 weighted, 30.44 unweighted), read to fix choice 6.
+- By hand, while reading: (a) with a local employment effect near -1 percent equation (A48) gives epsilon near 0.17, with -1.1 percent nearer 0.155 to 0.165;
+  (b) the printed -0.56 percent of Table A34 times 0.3526 is about -0.197 points, times 0.39 about -0.218, so the base of choice 6 was
+  expected to fit the printed 0.2 and 3.3 better than the other reading; (c) the tradable productivity figure 0.33 follows from the shock size of choice 7.
+  Choice 6 is made on principle (the authors' own data and weights) but was not made blind.
+- No regression was run. No aggregate effect was computed from our own estimates.
+8350f8138f465083456b7dcf351c370a0709005a2098ecefb860ac619b200ca5  out/choices.tsv
+726d14910c8c066e1ee86893f3a1774b9e47e27eeaa893f8d78651442cc6e90c  out/match_rule.txt
+
+First run of the aggregate step finished Wed Dec 23 17:34:19 PST 2026. Changes after it are listed in out/after_results.txt.

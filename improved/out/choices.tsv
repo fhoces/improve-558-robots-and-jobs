@@ -1,0 +1,19 @@
+n	choice	value fixed	why	could change the main number	other readings reported
+1	version	the 2020 journal article; formulas from the online appendix in the co-author's copy	the census scores that version	no	none
+2	outcome, regressor, instrument, controls, weights of the two regressions	as in the authors' Table 7 script (panel A, columns 3 and 6)	translation, nothing chosen	yes	columns 1, 2, 4, 5 and panels B to E, same code
+3	weights of the wage regression	wage earners of the cell in 1990	the script; the table note says population	little	none
+4	cells with one observation	dropped (iteratively) in the wage regression	the Stata command does so and the count of 87,100 needs it	no	none
+5	standard errors	employment: clustered by state without small-sample factor; wages: with the usual factor	defaults of the two Stata commands as far as known, not tested	no, diagnostic only	none
+6	percentage points to percent	the private employment to population ratio of 1990 in the authors' file (variable base_emppriv), averaged over the 722 zones with 1990 population as weight: 35.26 percent; the same base for the way in (local effect) and the way out (aggregate effect)	the paper names no base; this is the national ratio in the authors' own data, with the weight of their regression	YES	a base of 39 (the text calls 0.39 points "roughly a 1 percent decline")
+7	size of the shock	one robot per thousand workers: sum of shares times d theta/(1-theta) = 0.001 times gammaM/gammaL	definition of adjusted penetration, equation 12	yes	none
+8	local effects	the system (A15), (A36) to (A39) with d ln Y = d ln Pi = G = 0	appendix A3, item 6	yes	none
+9	eta and epsilon	both solved so that the system returns the two estimated local effects	appendix A3, item 6	yes	none
+10	psi	0.02, as printed in the article	one of the eight typed values	little	psi solved together with epsilon from (A47), as appendix A3 describes
+11	share of employment in tradables	alpha phi/(1 - phi + alpha phi) = 0.1826	printed formula, appendix A3 item 4	little	0.18 as printed; the same formula with the labor share in tasks
+12	labor share in tasks	0.9916; robot investment share iota = alpha(1-sL)/(1+eta); overall labor share 1-phi+phi alpha sL/(1-iota)	printed	little	none
+13	aggregate effects	the system (A41) to (A46)	Proposition A7 with a labor share in tasks below 1 has no printed closed form	yes	none
+14	workers per robot	aggregate effect in points / 100 / 0.0006 (0.6 robots per thousand people)	printed formula of footnote 26	yes, for this check	0.619 per thousand, implied by the footnote's 756,000 jobs for 0.39 points and 120,000 robots
+15	jobs	workers per robot times 120,000 robots	footnote 26	yes, for this check	as in 14
+16	estimates fed to the model	our own unrounded estimates	the run that counts	little	the printed -0.39 and -0.77 (diagnosis only)
+17	Table A34, columns that change pi0 or gammaM/gammaL	labor share in tasks kept at 0.9916	the table lists what is varied and does not list it	no, side check	labor share recomputed from appendix A3 item 2
+18	alternative inference block of the script (Table A30)	not translated	off the chain	no	none
