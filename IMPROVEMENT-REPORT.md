@@ -5,8 +5,8 @@
 | Study | Robots and Jobs: Evidence from US Labor Markets |
 | Authors | Daron Acemoglu and Pascual Restrepo, 2020 |
 | Version used | Journal of Political Economy 128(6), 2020 (https://doi.org/10.1086/705716), with the online appendix as printed in the authors' version of 29 May 2019 (pages below are of that version) |
-| Census score before | 4 of 7: licensed software: needs Stata |
-| Census score after | 5 of 7: the whole calculation runs from the authors' processed data and does not give the printed employment effect under the rule fixed in advance; marks "code translated to R", "our code for the last step", "eight parameters as printed", "from processed data" |
+| Census score before | 3 of 6: licensed software: needs Stata |
+| Census score after | 4 of 6: the whole calculation runs from the authors' processed data and does not give the printed employment effect under the rule fixed in advance; marks "code translated to R", "our code for the last step", "eight parameters as printed", "from processed data" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6, with a second check by another agent of the same model, under the census project's improvement protocol |
 | Cost | 4.32 dollars at API list prices: 2.23 for the searches, the code and its checks and 2.09 for the second check and this repository |
